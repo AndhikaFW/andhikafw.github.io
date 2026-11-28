@@ -575,3 +575,18 @@ The content `<div>` is where all your content goes.
     }
 
 }
+
+/* Portofolio proyek */
+.portfolio {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3em 1.5em 0;
+  color: #fff;
+}
+.portfolio h2 { color: #f5dd00; text-align: center; }
+.project { margin-bottom: 3em; }
+.project-media, .project-text { padding: 0 1em; }
+.project-media img { width: 100%; border-radius: 12px; margin-bottom: 1em; }
+.project-text h3 { color: #f5dd00; margin-bottom: 0.2em; }
+.project-meta { opacity: 0.7; margin-top: 0; }
+.project-text a.pure-button { background: #1f2f5c; color: #fff; }
