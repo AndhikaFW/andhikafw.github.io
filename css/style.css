@@ -577,16 +577,80 @@ The content `<div>` is where all your content goes.
 }
 
 /* Portofolio proyek */
-.portfolio {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 3em 1.5em 0;
-  color: #fff;
+.portfolio, .portfolio * {
+  box-sizing: border-box;
 }
-.portfolio h2 { color: #f5dd00; text-align: center; }
-.project { margin-bottom: 3em; }
-.project-media, .project-text { padding: 0 1em; }
-.project-media img { width: 100%; border-radius: 12px; margin-bottom: 1em; }
-.project-text h3 { color: #f5dd00; margin-bottom: 0.2em; }
-.project-meta { opacity: 0.7; margin-top: 0; }
-.project-text a.pure-button { background: #1f2f5c; color: #fff; }
+.portfolio {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 0;
+}
+.portfolio h2 {
+  color: #f6db00;
+  text-align: center;
+  font-size: 1.8rem;
+  margin: 0 0 2rem;
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 2rem;
+}
+.project {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+  background: #171b24;
+  border: 1px solid #2a303d;
+  border-radius: 16px;
+}
+.project > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.project-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  padding: 1.5rem;
+  line-height: 1.6;
+}
+.project { margin: 0; }
+.project-body > * { margin: 0; }
+.project-body h3 { color: #f6db00; font-size: 1.25rem; line-height: 1.3; }
+.project-body .project-meta {
+  color: #9aa3b2;
+  font-size: 0.85rem;
+  margin: 0.25rem 0 0.9rem;
+}
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 1rem 0 1.5rem;
+}
+.project-tags li {
+  padding: 0.15rem 0.7rem;
+  font-size: 0.8rem;
+  background: #232a38;
+  border-radius: 999px;
+}
+.project-body .project-link {
+  margin-top: auto;
+  padding: 0.6rem 1.4rem;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+  background: #21325e;
+  border-radius: 6px;
+}
+.project-body .project-link:hover,
+.project-body .project-link:focus-visible { background: #2d4482; }
+.portfolio + .container { margin-top: 5rem; }

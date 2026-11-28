@@ -2541,54 +2541,46 @@ z"/>
         </div>                          
       </div>
     </div>
-    <div class="portfolio">
+    <section class="portfolio">
       <h2>Portofolio Proyek</h2>
-
-      <div class="project pure-g">
-        <div class="pure-u-1 pure-u-md-1-2">
-          <div class="project-media">
-            <img class="pure-img" loading="lazy" src="images/vipark_perangkat.jpg" alt="Perangkat kamera VIPARK terpasang di area parkir">
-            <img class="pure-img" loading="lazy" src="images/vipark_aplikasi.jpg" alt="Denah slot parkir VIPARK di layar mobil">
-          </div>
-        </div>
-        <div class="pure-u-1 pure-u-md-1-2">
-          <div class="project-text">
+      <div class="project-grid">
+        <article class="project">
+          <img src="images/vipark_perangkat.jpg" width="960" height="540" loading="lazy" alt="Perangkat kamera VIPARK terpasang di area parkir">
+          <div class="project-body">
             <h3>VIPARK Parking Vision</h3>
-            <p class="project-meta">Capstone Desain Proyek, tim 5 orang &middot; 2026</p>
-            <p>Prototipe sistem manajemen parkir berbasis IoT dan Edge-AI. Satu kamera melayani tiga lajur, deteksi mobil dan plat berjalan di perangkat, lalu datanya diteruskan antar-node menuju gateway dan aplikasi pemantauan.</p>
-            <ul>
-              <li>YOLOv5n pada LuckFox Pico Mini (RV1103)</li>
-              <li>Jaringan rantai ESP32-S3 (ESP-NOW dan WiFi) ke Raspberry Pi 4</li>
-              <li>PCB kustom (KiCad) dan casing plafon</li>
-              <li>Aplikasi web dengan FastAPI, MongoDB, dan React</li>
+            <p class="project-meta">Capstone Desain Proyek &middot; Tim 5 orang &middot; 2026</p>
+            <p>Prototipe manajemen parkir IoT dan Edge-AI. Satu kamera memantau tiga lajur dan mendeteksi mobil serta plat di perangkat, lalu datanya diteruskan antar-node ke aplikasi pemantauan.</p>
+            <ul class="project-tags">
+            <li>YOLOv5n</li>
+            <li>LuckFox Pico Mini</li>
+            <li>ESP32-S3</li>
+            <li>Raspberry Pi 4</li>
+            <li>KiCad</li>
+            <li>FastAPI</li>
+            <li>React</li>
+            <li>MongoDB</li>
             </ul>
-            <a class="pure-button" target="_blank" rel="noopener noreferrer" href="https://github.com/AndhikaFW/LuckFox-PicoMini-ParkingVision">Lihat repositori</a>
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="https://github.com/AndhikaFW/LuckFox-PicoMini-ParkingVision">Lihat repositori</a>
           </div>
-        </div>
-      </div>
-
-      <div class="project pure-g">
-        <div class="pure-u-1 pure-u-md-1-2">
-          <div class="project-media">
-            <img class="pure-img" loading="lazy" src="images/pramuka_pusdatin.jpg" alt="Halaman Pusat Data dan Informasi Pramuka Kota Depok">
-          </div>
-        </div>
-        <div class="pure-u-1 pure-u-md-1-2">
-          <div class="project-text">
+        </article>
+        <article class="project">
+          <img src="images/pramuka_pusdatin.jpg" width="960" height="540" loading="lazy" alt="Halaman Pusat Data dan Informasi Pramuka Kota Depok">
+          <div class="project-body">
             <h3>Portal Pramuka Kota Depok</h3>
             <p class="project-meta">Pengembang utama &middot; 2026</p>
-            <p>Situs publik, CMS berita, dan portal data keanggotaan untuk Kwartir Cabang Kota Depok dalam satu aplikasi.</p>
-            <ul>
-              <li>Go dan PostgreSQL, dengan cache Redis</li>
-              <li>Pendataan dan verifikasi gugus depan dengan hak akses per peran</li>
-              <li>Kartu anggota digital dan e-sertifikat dengan kode QR</li>
-              <li>Pembatasan percobaan masuk, Content-Security-Policy, dan pengujian otomatis</li>
+            <p>Situs publik, CMS berita, dan portal data keanggotaan dalam satu aplikasi, dengan verifikasi gugus depan, hak akses per peran, serta kartu anggota dan e-sertifikat berkode QR.</p>
+            <ul class="project-tags">
+            <li>Go</li>
+            <li>PostgreSQL</li>
+            <li>Redis</li>
+            <li>Content-Security-Policy</li>
+            <li>Kode QR</li>
             </ul>
-            <a class="pure-button" target="_blank" rel="noopener noreferrer" href="https://pramukakotadepok.or.id">Kunjungi situs</a>
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="https://pramukakotadepok.or.id">Kunjungi situs</a>
           </div>
-        </div>
+        </article>
       </div>
-    </div>
+    </section>
     <div class="container pure-card">
       <div class="pure-g">
         <div class="pure-u-7-24 card-grid">
